@@ -10,6 +10,98 @@
     color: #333;
 }
 
+/* ====== ESTILOS PARA INDICADOR DE SCROLL ====== */
+
+/* Hint text arriba de la tabla */
+.scroll-hint {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+/* Wrapper principal con posición relativa para el gradiente */
+.table-scroll-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* Contenedor de scroll con scrollbar SIEMPRE visible */
+.table-scroll {
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch; /* Smooth scroll en iOS */
+    /* Scrollbar visible y estilizada */
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #888 #f1f1f1; /* Firefox */
+}
+
+    /* Scrollbar para Chrome/Safari/Edge */
+    .table-scroll::-webkit-scrollbar {
+        height: 8px;
+        display: block; /* Forzar visible */
+    }
+
+    .table-scroll::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+
+    .table-scroll::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 10px;
+    }
+
+        .table-scroll::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+/* Indicador de gradiente en el borde derecho */
+.scroll-indicator {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 8px; /* Espacio para scrollbar */
+    width: 30px;
+    background: linear-gradient(to left, rgba(255,255,255,0.95), transparent);
+    pointer-events: none; /* No bloquea clics */
+    z-index: 1;
+}
+
+/* Ocultar indicador cuando ya no hay más contenido (opcional, con JS) */
+.table-scroll-wrapper.scrolled-end .scroll-indicator {
+    display: none;
+}
+
+/* Tabla responsive */
+.pedido-table {
+    min-width: 600px; /* Fuerza scroll horizontal si pantalla < 600px */
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .pedido-table th,
+    .pedido-table td {
+        padding: 0.75rem;
+        text-align: left;
+        white-space: nowrap; /* Evita que el texto se rompa */
+    }
+
+    .pedido-table th {
+        background-color: #f8f9fa;
+        font-weight: 600;
+        border-bottom: 2px solid #dee2e6;
+    }
+
+    .pedido-table tbody tr {
+        border-bottom: 1px solid #dee2e6;
+    }
+
+        .pedido-table tbody tr:hover {
+            background-color: #f8f9fa;
+        }
+
 /* Botón volver */
 .pedido-volver-btn {
     display: inline-block;

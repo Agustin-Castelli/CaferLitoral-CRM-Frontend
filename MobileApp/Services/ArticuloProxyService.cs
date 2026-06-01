@@ -1,11 +1,6 @@
 ﻿using Core.DTOs;
 using Core.Interfaces;
 using Infrastructure.Api;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace MobileApp.Services
 {
@@ -14,136 +9,149 @@ namespace MobileApp.Services
         private readonly IArticuloService _apiService;
         private readonly IArticuloService _localService;
         private readonly IConnectivityService _connectivity;
+        private readonly IConnectionModeService _connectionMode; // ⬅️ NUEVO
 
         public ArticuloProxyService(
             ArticuloApiService apiService,
             ArticuloLocalService localService,
-            IConnectivityService connectivity)
+            IConnectivityService connectivity,
+            IConnectionModeService connectionMode) // ⬅️ NUEVO
         {
             _apiService = apiService;
             _localService = localService;
             _connectivity = connectivity;
+            _connectionMode = connectionMode; // ⬅️ NUEVO
         }
 
         public async Task<IEnumerable<ArticuloDTO>> GetAll()
         {
-            // Solo intentar API si hay conexión
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.GetAll();
+            }
+
+            // ⬇️ Solo si está en modo ONLINE, intentar API
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
-
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.GetAll();
-                }
-                catch (TaskCanceledException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Timeout en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
-                }
-                catch (HttpRequestException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error HTTP en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[ARTICULO PROXY] ❌ Error API: {ex.Message}");
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] → Cambiando a modo OFFLINE");
+
+                    _connectionMode.SetOfflineMode(); // ⬅️ Cambiar a offline si falla
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Sin conexión detectada");
+                _connectionMode.SetOfflineMode(); // ⬅️ Forzar offline
             }
 
-            // Usar servicio local como fallback
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Usando Local Service");
             return await _localService.GetAll();
         }
 
         public async Task<IEnumerable<ArticuloDTO>> ObtenerArticulos(int pageNumber = 1, int pageSize = 50)
         {
-            // Solo intentar API si hay conexión
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.ObtenerArticulos(pageNumber, pageSize);
+            }
+
+            // ⬇️ Solo si está en modo ONLINE, intentar API
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
-
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.ObtenerArticulos(pageNumber, pageSize);
-                }
-                catch (TaskCanceledException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Timeout en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
-                }
-                catch (HttpRequestException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error HTTP en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[ARTICULO PROXY] ❌ Error API: {ex.Message}");
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] → Cambiando a modo OFFLINE");
+
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Sin conexión detectada");
+                _connectionMode.SetOfflineMode();
             }
 
-            // Usar servicio local como fallback
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Usando Local Service");
             return await _localService.ObtenerArticulos(pageNumber, pageSize);
         }
 
         public async Task<IEnumerable<ArticuloDTO>> ObtenerArticulosPorNombre(string desArt)
         {
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.ObtenerArticulosPorNombre(desArt);
+            }
+
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.ObtenerArticulosPorNombre(desArt);
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[ARTICULO PROXY] ❌ Error API: {ex.Message}");
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                _connectionMode.SetOfflineMode();
             }
 
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Usando Local Service");
             return await _localService.ObtenerArticulosPorNombre(desArt);
         }
 
         public async Task<ArticuloDTO> ObtenerArticuloPorCodigo(string codArt)
         {
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.ObtenerArticuloPorCodigo(codArt);
+            }
+
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
+                    System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.ObtenerArticuloPorCodigo(codArt);
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[ARTICULO PROXY] ❌ Error API: {ex.Message}");
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                _connectionMode.SetOfflineMode();
             }
 
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[ARTICULO PROXY] Usando Local Service");
             return await _localService.ObtenerArticuloPorCodigo(codArt);
         }
     }

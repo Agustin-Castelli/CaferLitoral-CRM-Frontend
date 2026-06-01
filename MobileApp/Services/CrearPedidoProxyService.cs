@@ -2,11 +2,6 @@
 using Core.DTOs.Core.DTOs;
 using Core.Interfaces;
 using Infrastructure.Api;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace MobileApp.Services
 {
@@ -15,51 +10,53 @@ namespace MobileApp.Services
         private readonly ICrearPedidoService _apiService;
         private readonly ICrearPedidoService _localService;
         private readonly IConnectivityService _connectivity;
+        private readonly IConnectionModeService _connectionMode; // ⬅️ NUEVO
 
         public CrearPedidoProxyService(
             CrearPedidoApiService apiService,
             CrearPedidoLocalService localService,
-            IConnectivityService connectivity)
+            IConnectivityService connectivity,
+            IConnectionModeService connectionMode) // ⬅️ NUEVO
         {
             _apiService = apiService;
             _localService = localService;
             _connectivity = connectivity;
+            _connectionMode = connectionMode; // ⬅️ NUEVO
         }
 
         public async Task<bool> CrearPedidoAsync(CrearPedidoDTO pedido)
         {
-            // Solo intentar API si hay conexión
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[CREAR PEDIDO PROXY] 🔴 Modo OFFLINE - Guardando en Local");
+                return await _localService.CrearPedidoAsync(pedido);
+            }
+
+            // ⬇️ Solo si está en modo ONLINE, intentar API
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
-
+                    System.Diagnostics.Debug.WriteLine("[CREAR PEDIDO PROXY] 🟢 Modo ONLINE - Enviando a API");
                     return await _apiService.CrearPedidoAsync(pedido);
-                }
-                catch (TaskCanceledException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Timeout en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
-                }
-                catch (HttpRequestException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error HTTP en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[CREAR PEDIDO PROXY] ❌ Error API: {ex.Message}");
+                    System.Diagnostics.Debug.WriteLine("[CREAR PEDIDO PROXY] → Cambiando a modo OFFLINE");
+
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                System.Diagnostics.Debug.WriteLine("[CREAR PEDIDO PROXY] Sin conexión detectada");
+                _connectionMode.SetOfflineMode();
             }
 
             // Usar servicio local como fallback
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[CREAR PEDIDO PROXY] Guardando en Local Service");
             return await _localService.CrearPedidoAsync(pedido);
         }
     }

@@ -17,7 +17,7 @@
     else
     {
         <button class="pedido-volver-btn" @onclick="VolverAtras">← Volver</button>
-
+        
         <!-- Cabecera del pedido -->
         <div class="pedido-detalle-header">
             <h2 class="pedido-detalle-title">Pedido #@pedido.Csid</h2>
@@ -25,38 +25,46 @@
             <p><strong>Cliente:</strong> @cliente.NomCli</p>
             <p class="pedido-total"><strong>Total:</strong> $@pedido.ImpTotCbt.ToString("N2")</p>
         </div>
-
+        
         <!-- Detalles del pedido -->
         <div class="pedido-detalle-items">
             <h3 class="pedido-subtitle">Detalles</h3>
+            
             @if (pedido.Detalles != null && pedido.Detalles.Any())
             {
-                <div class="table-scroll">
-                    <table class="pedido-table">
-                        <thead>
-                            <tr>
-                                <th>Código</th>
-                                <th>Descripción</th>
-                                <th>Cantidad</th>
-                                <th>Precio Unit.</th>
-                                <th>Subtotal</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            @foreach (var det in pedido.Detalles)
-                            {
+                <!-- ⬇️ NUEVO: Hint visual arriba de la tabla -->
+                <p class="scroll-hint">← Desliza para ver más →</p>
+                
+                <!-- ⬇️ NUEVO: Wrapper con gradiente -->
+                <div class="table-scroll-wrapper">
+                    <div class="table-scroll">
+                        <table class="pedido-table">
+                            <thead>
                                 <tr>
-                                    <td>@det.CodArt</td>
-                                    <td>@det.DesArtAmp</td>
-                                    <td>@det.CanArt</td>
-                                    <td class="pedido-table-subtotal">$@det.PreArt.ToString("N2")</td>
-                                    <td class="pedido-table-subtotal">$@(det.CanArt* det.PreArt)</td>
+                                    <th>Código</th>
+                                    <th>Artículo</th>
+                                    <th>Cantidad</th>
+                                    <th>Precio Unit.</th>
+                                    <th>Subtotal</th>
                                 </tr>
-                            }
-                        </tbody>
-                    </table>
+                            </thead>
+                            <tbody>
+                                @foreach (var det in pedido.Detalles)
+                                {
+                                    <tr>
+                                        <td>@det.CodArt</td>
+                                        <td>@det.DesArtAmp</td>
+                                        <td>@det.CanArt</td>
+                                        <td class="pedido-table-subtotal">$@det.PreArt.ToString("N2")</td>
+                                        <td class="pedido-table-subtotal">$@(det.CanArt * det.PreArt)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                    <!-- ⬇️ NUEVO: Indicador de "más contenido a la derecha" -->
+                    <div class="scroll-indicator"></div>
                 </div>
-
             }
             else
             {
@@ -69,10 +77,11 @@
 @code {
     [Parameter] public string? PedidoId { get; set; }
     [Inject] NavigationManager Navigation { get; set; } = default!;
+    
     private PedidoDTO? pedido;
     private ClientData? cliente;
     private bool isLoading = true;
-
+    
     protected override async Task OnParametersSetAsync()
     {
         if (string.IsNullOrWhiteSpace(PedidoId))
@@ -82,8 +91,9 @@
             isLoading = false;
             return;
         }
-
+        
         isLoading = true;
+        
         try
         {
             pedido = await PedidoService.ObtenerPedidoPorCodigo(PedidoId);
@@ -100,7 +110,7 @@
             isLoading = false;
         }
     }
-
+    
     private void VolverAtras()
     {
         Navigation.NavigateTo($"/pedidos/{pedido?.CodCli}");

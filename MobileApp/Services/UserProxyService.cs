@@ -12,17 +12,22 @@ namespace MobileApp.Services
         private readonly IUserService _apiService;
         private readonly IUserService _localService;
         private readonly IConnectivityService _connectivity;
+        private readonly ITokenStorageService _tokenStorage;
+        private readonly IConnectionModeService _connectionMode;
 
         public UserProxyService(
             UserApiService apiService,
             UserLocalService localService,
-            IConnectivityService connectivity)
+            IConnectivityService connectivity,
+            ITokenStorageService tokenStorage,
+            IConnectionModeService connectionMode)
         {
             _apiService = apiService;
             _localService = localService;
             _connectivity = connectivity;
-
+            _tokenStorage = tokenStorage;
             System.Diagnostics.Debug.WriteLine($"--------------> UserProxyService inicializado <--------------");
+            _connectionMode = connectionMode;
         }
 
         public async Task<UserDataResponse?> LoginAsync(UserLoginDto request)
@@ -35,9 +40,45 @@ namespace MobileApp.Services
                 {
                     System.Diagnostics.Debug.WriteLine($"--------------> Intentando login contra API <--------------");
 
-                    return await _apiService.LoginAsync(request);
+                    var result = await _apiService.LoginAsync(request);
+
+                    if (result != null)
+                    {
+                        System.Diagnostics.Debug.WriteLine($"[USER PROXY] ✅ Login API exitoso");
+                        System.Diagnostics.Debug.WriteLine($"[USER PROXY] Token recibido: {!string.IsNullOrEmpty(result.Token)}");
+                        System.Diagnostics.Debug.WriteLine($"[USER PROXY] Token length: {result.Token?.Length ?? 0}");
+
+                        // 🔥 GUARDAR TOKEN CON MANEJO DE ERRORES
+                        try
+                        {
+                            await _tokenStorage.SetTokenAsync(result.Token);
+                            System.Diagnostics.Debug.WriteLine($"[USER PROXY] ✅ SetTokenAsync completado");
+
+                            // Verificar inmediatamente
+                            var tokenGuardado = await _tokenStorage.GetTokenAsync();
+                            if (string.IsNullOrEmpty(tokenGuardado))
+                            {
+                                System.Diagnostics.Debug.WriteLine($"[USER PROXY] ❌❌❌ ERROR CRÍTICO: Token NO se recuperó después de guardar");
+                            }
+                            else
+                            {
+                                System.Diagnostics.Debug.WriteLine($"[USER PROXY] ✅✅✅ Token verificado OK en UserProxy");
+                            }
+                        }
+                        catch (Exception tokenEx)
+                        {
+                            System.Diagnostics.Debug.WriteLine($"[USER PROXY] ❌❌❌ EXCEPCIÓN guardando token: {tokenEx.Message}");
+                            System.Diagnostics.Debug.WriteLine($"[USER PROXY] ❌ StackTrace: {tokenEx.StackTrace}");
+                        }
+
+                        // 🔥 ESTABLECER MODO ONLINE (sin await - depende de tu implementación)
+                        _connectionMode.SetOnlineMode(true);
+                        System.Diagnostics.Debug.WriteLine($"[USER PROXY] ✅ Modo online establecido");
+                    }
+
+                    return result;
                 }
-                catch(Exception ex)
+                catch (Exception ex)
                 {
                     System.Diagnostics.Debug.WriteLine($"Error: {ex}");
                     System.Diagnostics.Debug.WriteLine($"--------------> Falló login contra API, probando Local. <--------------");

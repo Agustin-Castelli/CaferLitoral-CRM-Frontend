@@ -38,11 +38,8 @@ namespace Infrastructure.Api
                 }
 
                 var result = await response.Content.ReadFromJsonAsync<UserDataResponse>();
-                if (result != null)
-                {
-                    result.Token = string.Empty;
-                }
-                return result;
+                System.Diagnostics.Debug.WriteLine($"[LOGIN-API] Token recibido: {!string.IsNullOrEmpty(result?.Token)}");
+                return result; // ✅ Mantener el token tal cual viene
             }
             catch (Exception ex)
             {

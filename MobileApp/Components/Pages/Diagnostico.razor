@@ -1,0 +1,175 @@
+﻿@page "/diagnostico"
+@using MobileApp.Services
+@inject IConnectionModeService ConnectionMode
+@inject ITokenStorageService TokenStorage
+@inject IHttpClientFactory HttpClientFactory
+@inject NavigationManager Navigation
+
+<div style="padding: 20px; max-width: 600px; margin: 0 auto;">
+    <h3 style="margin-bottom: 20px;">🔧 Diagnóstico de Conexión</h3>
+
+    <div style="background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); padding: 20px;">
+
+        <!-- Estado Actual -->
+        <h4 style="margin-bottom: 15px; color: #333;">Estado Actual</h4>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 12px; font-weight: bold; width: 40%;">Modo:</td>
+                <td style="padding: 12px;">
+                    @if (ConnectionMode.IsOnlineMode)
+                    {
+                        <span style="color: #28a745; font-weight: bold;">🟢 ONLINE (Usando API)</span>
+                    }
+                    else
+                    {
+                        <span style="color: #dc3545; font-weight: bold;">🔴 OFFLINE (Usando Local)</span>
+                    }
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 12px; font-weight: bold;">Token JWT:</td>
+                <td style="padding: 12px;">
+                    @if (tieneToken)
+                    {
+                        <span style="color: #28a745;">✅ Presente</span>
+                    }
+                    else
+                    {
+                        <span style="color: #dc3545;">❌ Ausente</span>
+                    }
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 12px; font-weight: bold;">URL Base:</td>
+                <td style="padding: 12px; font-size: 11px; word-break: break-all;">@baseUrl</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; font-weight: bold;">Última Prueba:</td>
+                <td style="padding: 12px;">@ultimaPrueba</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 12px; font-weight: bold;">Método Storage:</td>
+                <td style="padding: 12px; font-size: 12px;">@metodoStorage</td>
+            </tr>
+        </table>
+
+        <!-- Botón de Prueba -->
+        <button @onclick="ProbarConexion"
+                disabled="@probando"
+                style="width: 100%; padding: 15px; background: #007bff; color: white; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer;">
+            @if (probando)
+            {
+                <text>⏳ Probando...</text>
+            }
+            else
+            {
+                <text>🔄 Probar Conexión API</text>
+            }
+        </button>
+
+        <!-- Resultado de la Prueba -->
+        @if (!string.IsNullOrEmpty(resultadoPrueba))
+        {
+            <div style="margin-top: 20px; padding: 15px; background: @(pruebaExitosa ? "#d4edda" : "#f8d7da"); border: 1px solid @(pruebaExitosa ? "#c3e6cb" : "#f5c6cb"); border-radius: 5px;">
+                <strong style="color: @(pruebaExitosa ? "#155724" : "#721c24");">
+                    @(pruebaExitosa ? "✅ ÉXITO" : "❌ ERROR")
+                </strong>
+                <br />
+                <span style="color: @(pruebaExitosa ? "#155724" : "#721c24"); font-size: 14px;">
+                    @resultadoPrueba
+                </span>
+            </div>
+        }
+
+        <!-- Botón Volver -->
+        <button @onclick='() => Navigation.NavigateTo("/")'
+                style="width: 100%; margin-top: 15px; padding: 12px; background: #6c757d; color: white; border: none; border-radius: 5px; font-size: 14px; cursor: pointer;">
+            ← Volver al Inicio
+        </button>
+    </div>
+</div>
+
+@code {
+    private bool tieneToken = false;
+    private string baseUrl = "";
+    private string ultimaPrueba = "Nunca";
+    private string resultadoPrueba = "";
+    private bool pruebaExitosa = false;
+    private bool probando = false;
+    private string metodoStorage = "Desconocido";
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Verificar token
+        var token = await TokenStorage.GetTokenAsync();
+        tieneToken = !string.IsNullOrEmpty(token);
+
+        // 🔥 VERIFICAR QUÉ MÉTODO SE ESTÁ USANDO
+        metodoStorage = Preferences.Default.Get("token_storage_method", "No configurado");
+
+        // Obtener URL base
+        var httpClient = HttpClientFactory.CreateClient("ApiClient");
+        baseUrl = httpClient.BaseAddress?.ToString() ?? "No configurada";
+    }
+
+    private async Task ProbarConexion()
+    {
+        probando = true;
+        resultadoPrueba = "";
+        StateHasChanged();
+
+        try
+        {
+            var httpClient = HttpClientFactory.CreateClient("ApiClient");
+
+            System.Diagnostics.Debug.WriteLine("[DIAGNOSTICO] Iniciando prueba de conexión...");
+
+            // Hacer petición a la API
+            var response = await httpClient.GetAsync("Articulo/GetAll");
+
+            ultimaPrueba = DateTime.Now.ToString("HH:mm:ss");
+
+            if (response.IsSuccessStatusCode)
+            {
+                pruebaExitosa = true;
+                resultadoPrueba = $"Conexión exitosa a la API (Status: {response.StatusCode})";
+                System.Diagnostics.Debug.WriteLine("[DIAGNOSTICO] ✅ Prueba exitosa");
+            }
+            else if (response.StatusCode == System.Net.HttpStatusCode.Unauthorized)
+            {
+                pruebaExitosa = false;
+                resultadoPrueba = "Error 401: Token inválido o expirado. Intenta cerrar sesión y volver a ingresar.";
+                System.Diagnostics.Debug.WriteLine("[DIAGNOSTICO] ❌ 401 Unauthorized");
+            }
+            else
+            {
+                pruebaExitosa = false;
+                resultadoPrueba = $"Error HTTP: {response.StatusCode} - {response.ReasonPhrase}";
+                System.Diagnostics.Debug.WriteLine($"[DIAGNOSTICO] ❌ Error: {response.StatusCode}");
+            }
+        }
+        catch (HttpRequestException ex)
+        {
+            pruebaExitosa = false;
+            resultadoPrueba = $"Error de conexión: No se puede alcanzar el servidor. Verifica tu conexión a internet.";
+            System.Diagnostics.Debug.WriteLine($"[DIAGNOSTICO] ❌ HttpRequestException: {ex.Message}");
+        }
+        catch (TaskCanceledException ex)
+        {
+            pruebaExitosa = false;
+            resultadoPrueba = "Timeout: El servidor tardó demasiado en responder.";
+            System.Diagnostics.Debug.WriteLine($"[DIAGNOSTICO] ❌ Timeout: {ex.Message}");
+        }
+        catch (Exception ex)
+        {
+            pruebaExitosa = false;
+            resultadoPrueba = $"Error inesperado: {ex.Message}";
+            System.Diagnostics.Debug.WriteLine($"[DIAGNOSTICO] ❌ Exception: {ex}");
+        }
+        finally
+        {
+            probando = false;
+            StateHasChanged();
+        }
+    }
+}

@@ -1,5 +1,24 @@
-﻿@inherits LayoutComponentBase
+﻿@using MobileApp.Services
+@inherits LayoutComponentBase
+@inject IConnectionModeService ConnectionMode
 
+<!-- 🔥 BADGE DE CONEXIÓN -->
+<div style="position: fixed; top: 10px; right: 10px; z-index: 9999; pointer-events: none;">
+    @if (ConnectionMode.IsOnlineMode)
+    {
+        <span style="background: #28a745; color: white; padding: 6px 12px; border-radius: 20px; font-size: 11px; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.2); display: inline-block;">
+            🟢 API
+        </span>
+    }
+    else
+    {
+        <span style="background: #dc3545; color: white; padding: 6px 12px; border-radius: 20px; font-size: 11px; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.2); display: inline-block;">
+            🔴 Local
+        </span>
+    }
+</div>
+
+<!-- LAYOUT ORIGINAL -->
 <div class="page">
     <div class="sidebar">
         <NavMenu />
@@ -11,4 +30,3 @@
         </article>
     </main>
 </div>
-

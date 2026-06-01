@@ -93,12 +93,35 @@ public static class MauiProgram
         });
 
 
-        // Configurar HttpClient por nombre             ------------------------>       URL PRUEBAS LOCAL: http://localhost:5109/api/ 
+
+        // ========================================
+        // 🔐 JWT: SERVICIOS DE AUTENTICACIÓN
+        // ========================================
+
+        // Token Storage Service
+        builder.Services.AddSingleton<ITokenStorageService, TokenStorageService>();
+
+        // Authentication Delegating Handler (Transient - uno por HttpClient)
+        builder.Services.AddTransient<AuthenticationDelegatingHandler>();
+
+
+        // ANTES de los otros servicios:
+        builder.Services.AddSingleton<IConnectionModeService, ConnectionModeService>();
+
+        // ========================================
+        // 🌐 CONFIGURAR HttpClient CON JWT
+        // ========================================
+
+        // Configurar HttpClient por nombre        ------------------------>       URL PRUEBAS LOCAL: http://localhost:5109/api/        URL RED LOCAL EMPRESA: http://192.168.0.1:5000/api/
+        var apiBaseAddress = "https://concentrate-sealed-blades-trade.trycloudflare.com/api/";
+
+        // HttpClient principal CON autenticación automática
         builder.Services.AddHttpClient("ApiClient", client =>
         {
-            client.BaseAddress = new Uri("http://localhost:5109/api/");  //COLOCAR AQUI LA URL - YA SEA PRUEBAS EN LOCAL, CON SERVIDOR DEDICADO EN NGROK O EN PRODUCCION.
+            client.BaseAddress = new Uri(apiBaseAddress);
             client.Timeout = TimeSpan.FromSeconds(30);
-        });
+        })
+        .AddHttpMessageHandler<AuthenticationDelegatingHandler>(); // ⬅️ IMPORTANTE: Agrega token automáticamente
 
         // Registrar servicios
         builder.Services.AddSingleton<IConnectivity>(Connectivity.Current);

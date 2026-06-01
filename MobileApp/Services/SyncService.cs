@@ -95,15 +95,11 @@ namespace MobileApp.Services
                 if (_conn.State != ConnectionState.Open)
                     await _conn.OpenAsync(ct);
 
-
-
-                // --- INICIO: BLOQUE DIAGNÓSTICO (pegar aquí) ---
+                // --- BLOQUE DIAGNÓSTICO ---
                 try
                 {
-                    // Loguear connection string (para ver qué fichero se está usando)
                     _logger?.LogInformation("[SYNC] ConnectionString: {cs}", _conn.ConnectionString);
 
-                    // Listar tablas existentes en la DB
                     var tables = (await _conn.QueryAsync<string>(
                         "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;")).ToList();
 
@@ -112,7 +108,6 @@ namespace MobileApp.Services
                     else
                         _logger?.LogInformation("[SYNC] Tablas en DB: {tables}", string.Join(", ", tables));
 
-                    // Mostrar esquema de la tabla Artic (si existe)
                     var artSchema = await _conn.QueryFirstOrDefaultAsync<string>(
                         "SELECT sql FROM sqlite_master WHERE type='table' AND name = @name;", new { name = "Artic" });
 
@@ -121,39 +116,36 @@ namespace MobileApp.Services
                 catch (Exception exDiag)
                 {
                     _logger?.LogError(exDiag, "[SYNC] Error diagnosticando DB antes de iniciar transacción");
-                    // opcional: devolver un resultado informativo y abortar la sync para evitar daños
                     return new SyncResult { Message = $"Error diagnostico DB: {exDiag.Message}" };
                 }
-                // --- FIN: BLOQUE DIAGNÓSTICO ---
-
-
+                // --- FIN BLOQUE DIAGNÓSTICO ---
 
                 using var transaction = _conn.BeginTransaction();
 
                 try
                 {
-                    // Preparar sentencias upsert (SQLite >= 3.24: INSERT ... ON CONFLICT DO UPDATE)
+                    // ⬇️ CAMBIO 1: INCLUIR Inactivo en el UPSERT
                     const string upsertArtic = @"
-                                                    INSERT INTO Artic (CodArt, DesArt)
-                                                    VALUES (@CodArt, @DesArt)
-                                                    ON CONFLICT(CodArt) DO UPDATE SET
-                                                        DesArt = excluded.DesArt;";
+                INSERT INTO Artic (CodArt, DesArt, Inactivo)
+                VALUES (@CodArt, @DesArt, 0)
+                ON CONFLICT(CodArt) DO UPDATE SET
+                    DesArt = excluded.DesArt,
+                    Inactivo = 0;";
 
                     const string upsertPreVen = @"
-                                                    INSERT INTO PreVen (CodList, Codart, codunimed, CodMon, Precio, FecUltMod, FecIng, UsrIng, WksIng, fecexp)
-                                                    VALUES (@CodList, @CodArt, @CodUni, @CodMon, @Precio, @FecUltMod, @FecIng, @UsrIng, @WksIng, @FecExp)
-                                                    ON CONFLICT(CodList, Codart, codunimed) DO UPDATE SET
-                                                        Precio = excluded.Precio,
-                                                        FecUltMod = excluded.FecUltMod,
-                                                        FecIng = excluded.FecIng,
-                                                        UsrIng = excluded.UsrIng;";
+                INSERT INTO PreVen (CodList, Codart, codunimed, CodMon, Precio, FecUltMod, FecIng, UsrIng, WksIng, fecexp)
+                VALUES (@CodList, @CodArt, @CodUni, @CodMon, @Precio, @FecUltMod, @FecIng, @UsrIng, @WksIng, @FecExp)
+                ON CONFLICT(CodList, Codart, codunimed) DO UPDATE SET
+                    Precio = excluded.Precio,
+                    FecUltMod = excluded.FecUltMod,
+                    FecIng = excluded.FecIng,
+                    UsrIng = excluded.UsrIng;";
 
                     int countArtic = 0;
                     int countPreVen = 0;
 
-                    // Valores por defecto para tabla PreVen (ajustalos si los necesitás distintos)
                     const short defaultCodList = 1;
-                    const string defaultCodUni = "UN"; // 2 chars
+                    const string defaultCodUni = "UN";
                     const short defaultCodMon = 1;
                     var now = DateTime.UtcNow;
 
@@ -188,6 +180,34 @@ namespace MobileApp.Services
                         countPreVen++;
                     }
 
+                    // ⬇️ CAMBIO 2: MARCAR COMO INACTIVOS LOS QUE NO VINIERON DE LA API
+                    _logger?.LogInformation("[SYNC] Marcando como inactivos los artículos que no vinieron de la API...");
+
+                    var codigosAPI = lista.Select(a => a.CodArt?.Trim()).Where(c => !string.IsNullOrEmpty(c)).ToList();
+
+                    if (codigosAPI.Any())
+                    {
+                        // Construir lista de parámetros para evitar SQL injection
+                        var parameters = new DynamicParameters();
+                        var placeholders = new List<string>();
+
+                        for (int i = 0; i < codigosAPI.Count; i++)
+                        {
+                            var paramName = $"@cod{i}";
+                            placeholders.Add(paramName);
+                            parameters.Add(paramName, codigosAPI[i]);
+                        }
+
+                        var updateInactivos = $@"
+                    UPDATE Artic 
+                    SET Inactivo = 1 
+                    WHERE CodArt NOT IN ({string.Join(", ", placeholders)});";
+
+                        var inactivosCount = await _conn.ExecuteAsync(updateInactivos, parameters, transaction: transaction);
+
+                        _logger?.LogInformation("[SYNC] Artículos marcados como inactivos: {count}", inactivosCount);
+                    }
+
                     transaction.Commit();
 
                     result.InsertedOrUpdatedArtic = countArtic;
@@ -199,7 +219,7 @@ namespace MobileApp.Services
                 {
                     try { transaction.Rollback(); } catch { }
                     _logger?.LogError(exTx, "[SYNC] Error dentro de la transacción, rollback ejecutado.");
-                    result.Failed = lista.Count; // indicativo
+                    result.Failed = lista.Count;
                     result.Message = $"Error al insertar en SQLite: {exTx.Message}";
                 }
 

@@ -3,28 +3,144 @@
   "WorkspaceRootPath": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\diagnostico.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\diagnostico.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\tokenstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\tokenstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\userproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\userproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\bottomnav.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\bottomnav.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\wwwroot\\css\\pedidodetalle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\wwwroot\\css\\pedidodetalle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\pedidodetalle.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\pedidodetalle.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\syncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\syncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\crearpedidosyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\crearpedidosyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\bonificacionproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\bonificacionproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\articulolocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\articulolocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\articulodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\articulodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\articulos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\articulos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\articuloproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\articuloproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\crearpedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\crearpedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\pedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\pedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\bocentproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\bocentproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\clientproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\clientproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\connectionmodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\connectionmodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\authenticationdelegatinghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\authenticationdelegatinghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\syncmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\syncmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\syncmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\syncmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\connectivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\connectivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\userlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\userlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\crearpedido.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\crearpedido.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\crearpedidosyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\crearpedidosyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\crearpedidoapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,10 +151,6 @@
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\crearpedidolocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\crearpedido.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\crearpedido.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\bonificacionlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\bonificacionlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -47,44 +159,12 @@
       "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\bonificacionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\bonificacionproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\bonificacionproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\articulos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\articulos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\bocentapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\bocentapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\pedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\pedidoproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\connectivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\connectivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\articuloproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\articuloproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\interfaces\\ibonificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\interfaces\\ibonificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\clientproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\clientproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\pedidodetalle.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\pedidodetalle.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\wwwroot\\css\\articulos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
@@ -103,16 +183,8 @@
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\pedidos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\bocentproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\bocentproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\crearpedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -159,14 +231,6 @@
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\wwwroot\\css\\crear-pedido.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\articulolocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\articulolocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\articuloapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\articuloapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\bocaentregadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\bocaentregadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -175,20 +239,8 @@
       "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\clientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\articulodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\articulodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\interfaces\\iarticuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -223,10 +275,6 @@
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -235,20 +283,8 @@
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\wwwroot\\css\\pedidodetalle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\wwwroot\\css\\pedidodetalle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\interfaces\\icrearpedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -257,18 +293,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\clientapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\clientapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\infrastructure\\api\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF3874F8-2D7A-4E29-A18F-BD68F12D4592}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\api\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\userlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\userlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\userproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\services\\userproxyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\services\\clientlocalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -281,10 +305,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\interfaces\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\interfaces\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -303,20 +323,12 @@
       "RelativeMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|solutionrelative:core\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\bottomnav.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\bottomnav.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\wwwroot\\images\\logocl.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\wwwroot\\images\\logocl.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\mobileapp\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE705F0E-0A24-4930-830F-6668DF06C73F}|MobileApp\\MobileApp.csproj|solutionrelative:mobileapp\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52664A9B-AE28-4AD9-AAF5-F1613DCF20F8}|Core\\Core.csproj|c:\\users\\agustin\\source\\repos\\caferlitoral-crm-frontend\\core\\interfaces\\iconnectivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -329,16 +341,429 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 254,
-          "SelectedChildIndex": 6,
+          "DockedHeight": 544,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Diagnostico.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Diagnostico.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Diagnostico.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Diagnostico.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Pages\\Diagnostico.razor",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAUwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T22:42:58.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SyncService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\SyncService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\SyncService.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAAAO4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T16:44:16.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoDetalle.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\PedidoDetalle.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\PedidoDetalle.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\PedidoDetalle.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Pages\\PedidoDetalle.razor",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T01:39:30.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PedidoDetalle.css",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\PedidoDetalle.css",
+              "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\PedidoDetalle.css",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\PedidoDetalle.css",
+              "RelativeToolTip": "MobileApp\\wwwroot\\css\\PedidoDetalle.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-03T02:47:30.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T23:16:04.894Z"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "BottomNav.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\BottomNav.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\BottomNav.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\BottomNav.razor",
+              "RelativeToolTip": "MobileApp\\Components\\BottomNav.razor",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T13:56:03.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MobileApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MauiProgram.cs",
+              "RelativeToolTip": "MobileApp\\MauiProgram.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwHMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:27:46.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ArticuloDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\ArticuloDTOs.cs",
+              "RelativeDocumentMoniker": "Core\\DTOs\\ArticuloDTOs.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\ArticuloDTOs.cs",
+              "RelativeToolTip": "Core\\DTOs\\ArticuloDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T21:35:46.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T03:34:33.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TokenStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\TokenStorageService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\TokenStorageService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\TokenStorageService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\TokenStorageService.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T19:15:21.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\UserProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\UserProxyService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswEoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T20:46:38.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RedirectToLogin.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\RedirectToLogin.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\RedirectToLogin.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\RedirectToLogin.razor",
+              "RelativeToolTip": "MobileApp\\Components\\RedirectToLogin.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwB4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T20:48:49.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BonificacionProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BonificacionProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\BonificacionProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BonificacionProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\BonificacionProxyService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAJ0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:46:15.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Articulos.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Articulos.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Articulos.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Articulos.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Pages\\Articulos.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T22:25:05.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ArticuloLocalService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloLocalService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\ArticuloLocalService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloLocalService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\ArticuloLocalService.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAA0wNUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:02:10.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "MobileApp\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwFgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:21:36.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\UserApiService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Api\\UserApiService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\UserApiService.cs",
+              "RelativeToolTip": "Infrastructure\\Api\\UserApiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:14:50.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PedidoProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\PedidoProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\PedidoProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\PedidoProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\PedidoProxyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T21:43:36.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CrearPedidoProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\CrearPedidoProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\CrearPedidoProxyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T05:08:42.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClientProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\ClientProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\ClientProxyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T20:47:43.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ArticuloProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\ArticuloProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\ArticuloProxyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:33:29.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BocEntProxyService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BocEntProxyService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\BocEntProxyService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BocEntProxyService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\BocEntProxyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:46:23.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConnectionModeService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectionModeService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\ConnectionModeService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectionModeService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\ConnectionModeService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T00:29:42.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MobileApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\App.xaml.cs",
+              "RelativeToolTip": "MobileApp\\App.xaml.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T21:57:49.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SyncManager.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncManager.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\SyncManager.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncManager.cs",
+              "RelativeToolTip": "MobileApp\\Services\\SyncManager.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:10:44.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthState.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthState.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\AuthState.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthState.cs",
+              "RelativeToolTip": "MobileApp\\Services\\AuthState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:47:35.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthenticationDelegatingHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthenticationDelegatingHandler.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\AuthenticationDelegatingHandler.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthenticationDelegatingHandler.cs",
+              "RelativeToolTip": "MobileApp\\Services\\AuthenticationDelegatingHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T19:16:06.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "MobileApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAnwEoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T20:26:42.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ConnectivityService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectivityService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\ConnectivityService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectivityService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\ConnectivityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:27:23.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NetworkService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\NetworkService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\NetworkService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\NetworkService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\NetworkService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T23:58:14.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Login.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Pages\\Login.razor",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAIwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T21:55:54.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserLocalService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserLocalService.cs",
+              "RelativeDocumentMoniker": "MobileApp\\Services\\UserLocalService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserLocalService.cs",
+              "RelativeToolTip": "MobileApp\\Services\\UserLocalService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAkwGAAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T22:14:55.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CrearPedido.razor",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\CrearPedido.razor",
+              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\CrearPedido.razor",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\CrearPedido.razor",
+              "RelativeToolTip": "MobileApp\\Components\\Pages\\CrearPedido.razor",
+              "ViewState": "AgIAALsAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T04:54:55.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "Core\\DTOs\\UserDTOs.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\UserDTOs.cs",
+              "RelativeToolTip": "Core\\DTOs\\UserDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T21:42:37.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "CrearPedidoLocalService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoLocalService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\CrearPedidoLocalService.cs",
@@ -346,50 +771,11 @@
               "RelativeToolTip": "MobileApp\\Services\\CrearPedidoLocalService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T23:15:40.67Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-29T23:15:40.67Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CrearPedidoProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\CrearPedidoProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\CrearPedidoProxyService.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T05:08:42.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CrearPedido.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\CrearPedido.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\CrearPedido.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\CrearPedido.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Pages\\CrearPedido.razor",
-              "ViewState": "AgIAADUBAAAAAAAAAAAAAEQBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-15T04:54:55.733Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CrearPedidoApiService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\CrearPedidoApiService.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Api\\CrearPedidoApiService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\CrearPedidoApiService.cs",
-              "RelativeToolTip": "Infrastructure\\Api\\CrearPedidoApiService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAqwMYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T04:50:59.589Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 34,
               "Title": "CrearPedidoSyncService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CrearPedidoSyncService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\CrearPedidoSyncService.cs",
@@ -397,64 +783,23 @@
               "RelativeToolTip": "MobileApp\\Services\\CrearPedidoSyncService.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAjwE0AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T22:11:47.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T22:11:47.087Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SyncService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\SyncService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\SyncService.cs",
-              "ViewState": "AgIAAH8BAAAAAAAAAAAiwEsBAABNAAAAAAAAAA==",
+              "DocumentIndex": 35,
+              "Title": "CrearPedidoApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\CrearPedidoApiService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Api\\CrearPedidoApiService.cs",
+              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\CrearPedidoApiService.cs",
+              "RelativeToolTip": "Infrastructure\\Api\\CrearPedidoApiService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwMYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-18T16:44:16.514Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-15T04:50:59.589Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SyncManager.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncManager.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\SyncManager.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\SyncManager.cs",
-              "RelativeToolTip": "MobileApp\\Services\\SyncManager.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAADwvyAAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-26T22:10:44.12Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\App.xaml.cs",
-              "RelativeDocumentMoniker": "MobileApp\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\App.xaml.cs",
-              "RelativeToolTip": "MobileApp\\App.xaml.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAUwB0AAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T21:57:49.692Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "MobileApp\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MauiProgram.cs",
-              "RelativeToolTip": "MobileApp\\MauiProgram.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAjwEQAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T23:27:46.786Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 38,
               "Title": "BonificacionApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\BonificacionApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\BonificacionApiService.cs",
@@ -466,7 +811,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 37,
               "Title": "BonificacionLocalService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BonificacionLocalService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\BonificacionLocalService.cs",
@@ -478,19 +823,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Articulos.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Articulos.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Articulos.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Articulos.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Pages\\Articulos.razor",
-              "ViewState": "AgIAADsBAAAAAAAAAAAYwEYBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-03T22:25:05.507Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 39,
               "Title": "BocEntApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\BocEntApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\BocEntApiService.cs",
@@ -502,79 +835,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ConnectivityService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectivityService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\ConnectivityService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ConnectivityService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\ConnectivityService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T13:27:23.039Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "PedidoProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\PedidoProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\PedidoProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\PedidoProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\PedidoProxyService.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAqwHEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T21:43:36.546Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ClientProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\ClientProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\ClientProxyService.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAqwHoAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T20:47:43.866Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAABYAAAAAAAAAAAAlwCkAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-05T03:34:33.144Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "BonificacionProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BonificacionProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\BonificacionProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BonificacionProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\BonificacionProxyService.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAIwGIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T03:46:15.506Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ArticuloProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\ArticuloProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\ArticuloProxyService.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-03T21:33:29.254Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 40,
               "Title": "IBonificacionService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IBonificacionService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IBonificacionService.cs",
@@ -586,19 +847,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "PedidoDetalle.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\PedidoDetalle.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\PedidoDetalle.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\PedidoDetalle.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Pages\\PedidoDetalle.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-03T01:39:30.379Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 43,
               "Title": "ClientStateService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientStateService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\ClientStateService.cs",
@@ -610,7 +859,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 44,
               "Title": "Pedidos.razor",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Pedidos.razor",
               "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Pedidos.razor",
@@ -622,19 +871,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Login.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Login.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Login.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Login.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Pages\\Login.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-25T21:55:54.482Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 45,
               "Title": "Home.razor",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "MobileApp\\Components\\Pages\\Home.razor",
@@ -646,7 +883,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 42,
               "Title": "CartStateService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\CartStateService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\CartStateService.cs",
@@ -658,7 +895,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 41,
               "Title": "Articulos.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\Articulos.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\Articulos.css",
@@ -670,19 +907,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "BocEntProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BocEntProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\BocEntProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BocEntProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\BocEntProxyService.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAwwGUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T22:46:23.409Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 46,
               "Title": "CrearPedidoDTOs.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\CrearPedidoDTOs.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\CrearPedidoDTOs.cs",
@@ -694,7 +919,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 47,
               "Title": "PedidoDTOs.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\PedidoDTOs.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\PedidoDTOs.cs",
@@ -706,7 +931,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 48,
               "Title": "CrearPedidoSyncDTO.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\CrearPedidoSyncDTO.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\CrearPedidoSyncDTO.cs",
@@ -718,7 +943,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 49,
               "Title": "PedidoApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\PedidoApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\PedidoApiService.cs",
@@ -730,7 +955,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 50,
               "Title": "PedidoLocalService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\PedidoLocalService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\PedidoLocalService.cs",
@@ -742,7 +967,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 52,
               "Title": "BonClaDetApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\BonClaDetApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\BonClaDetApiService.cs",
@@ -754,7 +979,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 53,
               "Title": "BonArtCliApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\BonArtCliApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\BonArtCliApiService.cs",
@@ -766,7 +991,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 54,
               "Title": "IBocEntService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IBocEntService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IBocEntService.cs",
@@ -778,7 +1003,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 55,
               "Title": "BonificacionDTO.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\BonificacionDTO.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\BonificacionDTO.cs",
@@ -790,7 +1015,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 51,
               "Title": "BocEntLocalService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\BocEntLocalService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\BocEntLocalService.cs",
@@ -802,7 +1027,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 56,
               "Title": "crear-pedido.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\crear-pedido.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\crear-pedido.css",
@@ -814,19 +1039,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "ArticuloLocalService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloLocalService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\ArticuloLocalService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ArticuloLocalService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\ArticuloLocalService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T20:02:10.765Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 57,
               "Title": "BocaEntregaDTO.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\BocaEntregaDTO.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\BocaEntregaDTO.cs",
@@ -838,7 +1051,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 58,
               "Title": "ClientDTOs.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\ClientDTOs.cs",
               "RelativeDocumentMoniker": "Core\\DTOs\\ClientDTOs.cs",
@@ -850,31 +1063,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "ArticuloDTOs.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\ArticuloDTOs.cs",
-              "RelativeDocumentMoniker": "Core\\DTOs\\ArticuloDTOs.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\ArticuloDTOs.cs",
-              "RelativeToolTip": "Core\\DTOs\\ArticuloDTOs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T21:35:46.059Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "ArticuloApiService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\ArticuloApiService.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Api\\ArticuloApiService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\ArticuloApiService.cs",
-              "RelativeToolTip": "Infrastructure\\Api\\ArticuloApiService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T21:31:36.714Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 59,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MainPage.xaml",
               "RelativeDocumentMoniker": "MobileApp\\MainPage.xaml",
@@ -886,31 +1075,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "NetworkService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\NetworkService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\NetworkService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\NetworkService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\NetworkService.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAkwDMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T23:58:14.646Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "DatabaseInitializer.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Data\\DatabaseInitializer.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Data\\DatabaseInitializer.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Data\\DatabaseInitializer.cs",
-              "RelativeToolTip": "MobileApp\\Data\\DatabaseInitializer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T21:21:36.283Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 61,
               "Title": "Pedidos.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\Pedidos.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\Pedidos.css",
@@ -922,7 +1087,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 60,
               "Title": "IArticuloService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IArticuloService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IArticuloService.cs",
@@ -934,7 +1099,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 62,
               "Title": "IPedidoService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IPedidoService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IPedidoService.cs",
@@ -946,7 +1111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 69,
               "Title": "NavMenu.razor.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\NavMenu.razor.css",
               "RelativeDocumentMoniker": "MobileApp\\Components\\Layout\\NavMenu.razor.css",
@@ -958,7 +1123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 66,
               "Title": "login.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\login.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\login.css",
@@ -970,7 +1135,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 70,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\App.xaml",
               "RelativeDocumentMoniker": "MobileApp\\App.xaml",
@@ -982,19 +1147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
-              "Title": "AuthState.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthState.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\AuthState.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\AuthState.cs",
-              "RelativeToolTip": "MobileApp\\Services\\AuthState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T20:47:35.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 63,
               "Title": "index.html",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\index.html",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\index.html",
@@ -1006,7 +1159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 65,
               "Title": "bootstrap.min.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
@@ -1018,7 +1171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 64,
               "Title": "app.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\app.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\app.css",
@@ -1030,7 +1183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 67,
               "Title": "MainActivity.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Platforms\\Android\\MainActivity.cs",
               "RelativeDocumentMoniker": "MobileApp\\Platforms\\Android\\MainActivity.cs",
@@ -1042,7 +1195,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 68,
               "Title": "MainApplication.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Platforms\\Android\\MainApplication.cs",
               "RelativeDocumentMoniker": "MobileApp\\Platforms\\Android\\MainApplication.cs",
@@ -1054,43 +1207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "AndroidManifest.xml",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Platforms\\Android\\AndroidManifest.xml",
-              "RelativeDocumentMoniker": "MobileApp\\Platforms\\Android\\AndroidManifest.xml",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Platforms\\Android\\AndroidManifest.xml",
-              "RelativeToolTip": "MobileApp\\Platforms\\Android\\AndroidManifest.xml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2025-10-09T22:12:46.497Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Layout\\MainLayout.razor",
-              "RelativeToolTip": "MobileApp\\Components\\Layout\\MainLayout.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-08T23:16:04.894Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 59,
-              "Title": "PedidoDetalle.css",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\PedidoDetalle.css",
-              "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\PedidoDetalle.css",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\PedidoDetalle.css",
-              "RelativeToolTip": "MobileApp\\wwwroot\\css\\PedidoDetalle.css",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAmwF4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-10-03T02:47:30.099Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 71,
               "Title": "ICrearPedidoService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\ICrearPedidoService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\ICrearPedidoService.cs",
@@ -1102,31 +1219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
-              "Title": "UserLocalService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserLocalService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\UserLocalService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserLocalService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\UserLocalService.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAuwCsAAABZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-18T22:14:55.623Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
-              "Title": "UserApiService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\UserApiService.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Api\\UserApiService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\UserApiService.cs",
-              "RelativeToolTip": "Infrastructure\\Api\\UserApiService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T23:14:50.811Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 72,
               "Title": "ClientApiService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Infrastructure\\Api\\ClientApiService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Api\\ClientApiService.cs",
@@ -1138,19 +1231,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
-              "Title": "UserProxyService.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserProxyService.cs",
-              "RelativeDocumentMoniker": "MobileApp\\Services\\UserProxyService.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\UserProxyService.cs",
-              "RelativeToolTip": "MobileApp\\Services\\UserProxyService.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowDQAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T20:46:38.983Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 73,
               "Title": "ClientLocalService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Services\\ClientLocalService.cs",
               "RelativeDocumentMoniker": "MobileApp\\Services\\ClientLocalService.cs",
@@ -1162,7 +1243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 74,
               "Title": "dashboard.css",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\css\\dashboard.css",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\css\\dashboard.css",
@@ -1174,19 +1255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "UserDTOs.cs",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\UserDTOs.cs",
-              "RelativeDocumentMoniker": "Core\\DTOs\\UserDTOs.cs",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\DTOs\\UserDTOs.cs",
-              "RelativeToolTip": "Core\\DTOs\\UserDTOs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-18T21:42:37.799Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 76,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Models\\Entities\\User.cs",
               "RelativeDocumentMoniker": "Core\\Models\\Entities\\User.cs",
@@ -1198,7 +1267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 77,
               "Title": "Client.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Models\\Entities\\Client.cs",
               "RelativeDocumentMoniker": "Core\\Models\\Entities\\Client.cs",
@@ -1210,7 +1279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 75,
               "Title": "IClientService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IClientService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IClientService.cs",
@@ -1222,7 +1291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 78,
               "Title": "Factura.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Models\\Entities\\Factura.cs",
               "RelativeDocumentMoniker": "Core\\Models\\Entities\\Factura.cs",
@@ -1234,7 +1303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 79,
               "Title": "IUserService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IUserService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IUserService.cs",
@@ -1246,19 +1315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
-              "Title": "BottomNav.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\BottomNav.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\BottomNav.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\BottomNav.razor",
-              "RelativeToolTip": "MobileApp\\Components\\BottomNav.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-14T13:56:03.737Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 80,
               "Title": "LogoCL.png -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - PNG [568x78, 32 bits, PNG]",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\wwwroot\\images\\LogoCL.png",
               "RelativeDocumentMoniker": "MobileApp\\wwwroot\\images\\LogoCL.png",
@@ -1270,19 +1327,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
-              "Title": "RedirectToLogin.razor",
-              "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\RedirectToLogin.razor",
-              "RelativeDocumentMoniker": "MobileApp\\Components\\RedirectToLogin.razor",
-              "ToolTip": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\RedirectToLogin.razor",
-              "RelativeToolTip": "MobileApp\\Components\\RedirectToLogin.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-13T20:48:49.77Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 81,
               "Title": "Routes.razor",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\Components\\Routes.razor",
               "RelativeDocumentMoniker": "MobileApp\\Components\\Routes.razor",
@@ -1294,7 +1339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 82,
               "Title": "IConnectivityService.cs",
               "DocumentMoniker": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\Core\\Interfaces\\IConnectivityService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IConnectivityService.cs",
@@ -1307,7 +1352,7 @@
           ]
         },
         {
-          "DockedHeight": 544,
+          "DockedHeight": 254,
           "SelectedChildIndex": -1,
           "Children": [
             {

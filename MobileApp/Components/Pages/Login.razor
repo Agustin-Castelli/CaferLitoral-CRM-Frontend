@@ -99,11 +99,34 @@
 
         try
         {
+            // 1. Hacer login
             var result = await UserService.LoginAsync(credentials);
 
             if (result != null)
             {
+                // 2. Establecer estado de autenticación
                 AuthState.SetLoggedIn(true, result);
+                System.Diagnostics.Debug.WriteLine("[LOGIN] ✅ Login exitoso");
+
+                // ⬇️ 3. NUEVO: Sincronizar DESPUÉS del login
+                try
+                {
+                    var app = Application.Current as App;
+
+                    if (app != null)
+                    {
+                        System.Diagnostics.Debug.WriteLine("[LOGIN] 🔄 Iniciando sincronización...");
+                        await app.PerformInitialSyncAsync();
+                        System.Diagnostics.Debug.WriteLine("[LOGIN] ✅ Sincronización completada");
+                    }
+                }
+                catch (Exception syncEx)
+                {
+                    System.Diagnostics.Debug.WriteLine($"[LOGIN] ⚠️ Error en sync: {syncEx.Message}");
+                    // No bloquear el login si falla la sincronización
+                }
+
+                // 4. Navegar al home
                 Navigation.NavigateTo("/", true);
             }
             else

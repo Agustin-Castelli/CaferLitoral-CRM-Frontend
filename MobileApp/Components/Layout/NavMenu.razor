@@ -33,9 +33,16 @@
                 </div>
             }
 
+            <!-- 🔥 DIAGNÓSTICO (NUEVO) -->
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="diagnostico">
+                    <span class="bi bi-wrench me-2"></span> Diagnóstico
+                </NavLink>
+            </div>
+
             <!-- CERRAR SESIÓN -->
             <div class="nav-item px-3">
-                <button class="btn btn-link nav-link" @onclick="LogoutAsync">
+                <button class="btn btn-link nav-link" @onclick="HandleLogoutAsync">
                     <span class="bi bi-box-arrow-right me-2"></span> Cerrar Sesión
                 </button>
             </div>
@@ -57,12 +64,12 @@
     protected override void OnInitialized()
     {
         AuthState.OnAuthenticationStateChanged += StateHasChanged;
-        ClientState.OnChange += StateHasChanged;   // 👈 suscripción extra
+        ClientState.OnChange += StateHasChanged;
     }
 
-    private async Task LogoutAsync()
+    private async Task HandleLogoutAsync()
     {
-        AuthState.Logout();
+        await AuthState.LogoutAsync();
         StateHasChanged();
         Navigation.NavigateTo("/login", forceLoad: true);
     }
@@ -70,6 +77,6 @@
     public void Dispose()
     {
         AuthState.OnAuthenticationStateChanged -= StateHasChanged;
-        ClientState.OnChange -= StateHasChanged;   // 👈 limpieza
+        ClientState.OnChange -= StateHasChanged;
     }
 }

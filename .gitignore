@@ -14,9 +14,14 @@ bld/
 [Ll]og/
 [Ll]ogs/
 
-# Visual Studio cache/options
+# Visual Studio
 .vs/
 .vscode/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # Visual Studio Code
 .vscode/*
@@ -32,36 +37,84 @@ bld/
 *.swo
 
 # User-specific files
-*.rsuser
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+.DS_Store
+Thumbs.db
 
 # MAUI specific
-.maui
+.maui/
 bin/
 obj/
 *.csproj.user
+
+# 🔥 MAUI Platform-specific (IMPORTANTE - Pesan mucho)
+Platforms/Android/bin/
+Platforms/Android/obj/
+Platforms/iOS/bin/
+Platforms/iOS/obj/
+Platforms/Windows/bin/
+Platforms/Windows/obj/
+Platforms/MacCatalyst/bin/
+Platforms/MacCatalyst/obj/
+
+# Android Gradle cache (IMPORTANTE - Puede pesar GB)
+.gradle/
+.android/
+local.properties
+
+# iOS CocoaPods (IMPORTANTE)
+Pods/
+Podfile.lock
+*.xcworkspace/
 
 # NuGet
 .nuget/
 *.nupkg
 *.snupkg
 packages/
+*.PackageReference.props
+
+# Compiled outputs (IMPORTANTE - Los APK/IPA pesan mucho)
+*.apk
+*.aab
+*.ipa
+*.app
+publish/
+AppPackages/
 
 # Local environment
 .env
 .env.local
 appsettings.local.json
+appsettings.Development.json
+
+# Test Results
+TestResults/
+coverage/
+opencover/
 
 # OS files
 .DS_Store
 Thumbs.db
+.gitkeep
 
-# Test Results
-TestResults/
+# IDE
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
 
-# Coverage
-coverage/
-opencover/
+# Build artifacts
+artifacts/
+dist/
+_ReSharper.*/
+
+# NuGet restore
+.nuget/nuget.exe
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+CaferLitoralCRM.db

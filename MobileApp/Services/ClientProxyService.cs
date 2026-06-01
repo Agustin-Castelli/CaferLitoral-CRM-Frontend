@@ -4,171 +4,122 @@ using Infrastructure.Api;
 
 namespace MobileApp.Services
 {
-    //public class ClientProxyService : IClientService
-    //{
-    //    private readonly IClientService _apiService;
-    //    private readonly IClientService _localService;
-    //    private readonly IConnectivityService _connectivity;
-
-    //    public ClientProxyService(
-    //        ClientApiService apiService,
-    //        ClientLocalService localService,
-    //        IConnectivityService connectivity)
-    //    {
-    //        _apiService = apiService;
-    //        _localService = localService;
-    //        _connectivity = connectivity;
-    //    }
-
-    //    public async Task<ClientData> GetClientePorIdAsync(int id)
-    //    {
-    //        if (_connectivity.IsConnected())
-    //        {
-    //            return await _apiService.GetClientePorIdAsync(id);
-    //        }
-    //        else
-    //        {
-    //            return await _localService.GetClientePorIdAsync(id);
-    //        }
-    //    }
-
-    //    public async Task<IEnumerable<ClientData>> SearchClientsAsync(string term)
-    //    {
-    //        if (_connectivity.IsConnected())
-    //        {
-    //            System.Diagnostics.Debug.WriteLine("Intentando acceder al metodo SearchClientsAsync desde ProxyService");
-    //            return await _apiService.SearchClientsAsync(term);
-    //        }
-    //        else
-    //        {
-    //            System.Diagnostics.Debug.WriteLine("Intentando acceder al METODO LOCAL de SearchClientsAsync");
-    //            return await _localService.SearchClientsAsync(term);
-    //        }
-    //    }
-
-    //    public async Task<ClientResumenDto?> GetResumenCliente(int codCli)
-    //    {
-    //        if (_connectivity.IsConnected())
-    //        {
-    //            return await _apiService.GetResumenCliente(codCli);
-    //        }
-    //        else
-    //        {
-    //            return await _localService.GetResumenCliente(codCli);
-    //        }
-    //    }
-
-
-    //    // Si tenés otros métodos (GetById, Sync, etc.) los replicás con el mismo patrón.
-    //}
-
     public class ClientProxyService : IClientService
     {
         private readonly IClientService _apiService;
         private readonly IClientService _localService;
         private readonly IConnectivityService _connectivity;
+        private readonly IConnectionModeService _connectionMode; // ⬅️ NUEVO
 
         public ClientProxyService(
             ClientApiService apiService,
             ClientLocalService localService,
-            IConnectivityService connectivity)
+            IConnectivityService connectivity,
+            IConnectionModeService connectionMode) // ⬅️ NUEVO
         {
             _apiService = apiService;
             _localService = localService;
             _connectivity = connectivity;
+            _connectionMode = connectionMode; // ⬅️ NUEVO
         }
 
         public async Task<IEnumerable<ClientData>> SearchClientsAsync(string term)
         {
-            System.Diagnostics.Debug.WriteLine($"[PROXY] SearchClientsAsync - Término: '{term}'");
+            System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] SearchClientsAsync - Término: '{term}'");
 
-            // Solo intentar API si hay conexión
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.SearchClientsAsync(term);
+            }
+
+            // ⬇️ Solo si está en modo ONLINE, intentar API
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
-
-                    // Configurar un timeout más corto para la operación
-                    using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(10));
-
+                    System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.SearchClientsAsync(term);
-                }
-                catch (TaskCanceledException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Timeout en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
-                }
-                catch (HttpRequestException ex)
-                {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error HTTP en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] ❌ Error API: {ex.Message}");
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                _connectionMode.SetOfflineMode();
             }
 
-            // Usar servicio local como fallback
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] Usando Local Service");
             return await _localService.SearchClientsAsync(term);
         }
 
         public async Task<ClientData> GetClientePorIdAsync(int id)
         {
-            System.Diagnostics.Debug.WriteLine($"[PROXY] GetClientePorIdAsync - ID: {id}");
+            System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] GetClientePorIdAsync - ID: {id}");
+
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.GetClientePorIdAsync(id);
+            }
 
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
+                    System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.GetClientePorIdAsync(id);
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] ❌ Error API: {ex.Message}");
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                _connectionMode.SetOfflineMode();
             }
 
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] Usando Local Service");
             return await _localService.GetClientePorIdAsync(id);
         }
 
         public async Task<ClientResumenDto?> GetResumenCliente(int codCli)
         {
-            System.Diagnostics.Debug.WriteLine($"[PROXY] GetResumenCliente - CodCli: {codCli}");
+            System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] GetResumenCliente - CodCli: {codCli}");
+
+            // ⬇️ VERIFICAR MODO PRIMERO
+            if (!_connectionMode.IsOnlineMode)
+            {
+                System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🔴 Modo OFFLINE - Usando Local directo");
+                return await _localService.GetResumenCliente(codCli);
+            }
 
             if (_connectivity.IsConnected())
             {
                 try
                 {
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Intentando con API Service");
+                    System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] 🟢 Modo ONLINE - Intentando API");
                     return await _apiService.GetResumenCliente(codCli);
                 }
                 catch (Exception ex)
                 {
-                    System.Diagnostics.Debug.WriteLine($"[PROXY] Error en API Service: {ex.Message}");
-                    System.Diagnostics.Debug.WriteLine("[PROXY] Fallback a Local Service");
+                    System.Diagnostics.Debug.WriteLine($"[CLIENT PROXY] ❌ Error API: {ex.Message}");
+                    _connectionMode.SetOfflineMode();
                 }
             }
             else
             {
-                System.Diagnostics.Debug.WriteLine("[PROXY] Sin conexión a internet");
+                _connectionMode.SetOfflineMode();
             }
 
-            System.Diagnostics.Debug.WriteLine("[PROXY] Usando Local Service");
+            System.Diagnostics.Debug.WriteLine("[CLIENT PROXY] Usando Local Service");
             return await _localService.GetResumenCliente(codCli);
         }
     }

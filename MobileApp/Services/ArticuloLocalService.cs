@@ -31,8 +31,10 @@ namespace MobileApp.Services
                 // Traer artículos
                 const string sqlArticulos = @"
             SELECT codart AS CodArt,
-                   desart AS DesArt
+                   desart AS DesArt,
+                   inactivo AS Inactivo
             FROM Artic
+            WHERE Inactivo = 0
             ORDER BY desart;";
 
                 var articulos = (await _conn.QueryAsync<ArticuloDTO>(sqlArticulos)).ToList();
@@ -86,8 +88,10 @@ namespace MobileApp.Services
                 // Traer artículos paginados
                 const string sqlArticulos = @"
             SELECT codart AS CodArt,
-                   desart AS DesArt
+                   desart AS DesArt,
+                   inactivo AS Inactivo
             FROM Artic
+            WHERE Inactivo = 0
             ORDER BY desart
             LIMIT @PageSize OFFSET @Offset;";
 
@@ -149,9 +153,11 @@ namespace MobileApp.Services
 
                 const string sqlArticulos = @"
                     SELECT codart AS CodArt,
-                           desart AS DesArt
+                           desart AS DesArt,
+                           inactivo AS Inactivo
                     FROM Artic
                     WHERE UPPER(TRIM(desart)) LIKE UPPER(TRIM('%' || @desArt || '%'))
+                        AND Inactivo = 0
                     ORDER BY desart;";
 
                 var articulos = (await _conn.QueryAsync<ArticuloDTO>(sqlArticulos, new { desArt })).ToList();
@@ -202,9 +208,10 @@ namespace MobileApp.Services
 
                 const string sqlArticulo = @"
                     SELECT codart AS CodArt,
-                           desart AS DesArt
+                           desart AS DesArt,
+                           inactivo AS Inactivo
                     FROM Artic
-                    WHERE codart = @codArt;";
+                    WHERE codart = @codArt AND Inactivo = 0;";
 
                 var articulo = await _conn.QueryFirstOrDefaultAsync<ArticuloDTO>(sqlArticulo, new { codArt });
 

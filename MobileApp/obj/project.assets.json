@@ -1213,7 +1213,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -4492,7 +4492,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -7755,7 +7755,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -11018,7 +11018,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -14281,7 +14281,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -17546,7 +17546,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.3": {
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -31045,73 +31045,39 @@
         "lib/net8.0-android34.0/Microsoft.Maui.Controls.pdb",
         "lib/net8.0-android34.0/Microsoft.Maui.Controls.xml",
         "lib/net8.0-android34.0/ar/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ar/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ca/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ca/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/cs/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/cs/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/da/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/da/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/de/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/de/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/el/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/el/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/es/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/es/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/fi/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/fi/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/fr/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/fr/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/he/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/he/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/hi/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/hi/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/hr/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/hr/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/hu/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/hu/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/id/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/id/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/it/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/it/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ja/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ja/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ko/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ko/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ms/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ms/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/nb/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/nb/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/nl/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/nl/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/pl/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/pl/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/pt-BR/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/pt-BR/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/pt/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/pt/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ro/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ro/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/ru/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/ru/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/sk/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/sk/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/sv/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/sv/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/th/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/th/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/tr/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/tr/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/uk/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/uk/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/vi/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/vi/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/zh-HK/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/zh-HK/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/zh-Hans/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/zh-Hans/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-android34.0/zh-Hant/Microsoft.Maui.Controls.resources.dll",
-        "lib/net8.0-android34.0/zh-Hant/shrunk/Microsoft.Maui.Controls.resources.dll",
         "lib/net8.0-ios17.0/Design/Microsoft.Maui.Controls.DesignTools.dll",
         "lib/net8.0-ios17.0/Design/Microsoft.Maui.Controls.DesignTools.pdb",
         "lib/net8.0-ios17.0/Microsoft.Maui.Controls.dll",
@@ -31865,10 +31831,10 @@
         "microsoft.maui.resizetizer.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/8.0.3": {
-      "sha512": "0kwNg0LBIvVTx9A2mo9Mnw4wLGtaeQgjSz5P13bOOwdWPPLe9HzI+XTkwiMhS7iQCM6X4LAbFR76xScaMw0MrA==",
+    "Microsoft.NET.ILLink.Tasks/8.0.22": {
+      "sha512": "MhcMithKEiyyNkD2ZfbDZPmcOdi0GheGfg8saEIIEfD/fol3iHmcV8TsZkD4ZYz5gdUuoX4YtlVySUU7Sxl9SQ==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/8.0.3",
+      "path": "microsoft.net.illink.tasks/8.0.22",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -31882,7 +31848,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.8.0.3.nupkg.sha512",
+        "microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net472/ILLink.Tasks.dll",
         "tools/net472/ILLink.Tasks.dll.config",
@@ -35427,7 +35393,7 @@
       "Microsoft.Extensions.Logging.Debug >= 8.0.1",
       "Microsoft.Maui.Controls >= 8.0.100",
       "Microsoft.Maui.Controls.Compatibility >= 8.0.100",
-      "Microsoft.NET.ILLink.Tasks >= 8.0.3",
+      "Microsoft.NET.ILLink.Tasks >= 8.0.22",
       "SQLitePCLRaw.bundle_green >= 2.1.11",
       "UI >= 1.0.0"
     ],
@@ -35451,7 +35417,7 @@
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
-    "version": "1.0.2",
+    "version": "1.0.0",
     "restore": {
       "projectUniqueName": "C:\\Users\\Agustin\\source\\repos\\CaferLitoral-CRM-Frontend\\MobileApp\\MobileApp.csproj",
       "projectName": "MobileApp",
@@ -35557,7 +35523,7 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[8.0.3, )",
+            "version": "[8.0.22, )",
             "autoReferenced": true
           },
           "SQLitePCLRaw.bundle_green": {
@@ -35584,7 +35550,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
       },
       "net8.0-windows10.0.19041": {
         "targetAlias": "net8.0-windows10.0.19041.0",
@@ -35639,8 +35605,24 @@
         "warn": true,
         "downloadDependencies": [
           {
+            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Crossgen2.win-x64",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Runtime.win-x64",
+            "version": "[8.0.22, 8.0.22]"
+          },
+          {
             "name": "Microsoft.Windows.SDK.NET.Ref",
-            "version": "[10.0.19041.31, 10.0.19041.31]"
+            "version": "[10.0.19041.56, 10.0.19041.56]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+            "version": "[8.0.22, 8.0.22]"
           }
         ],
         "frameworkReferences": {
@@ -35651,7 +35633,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.203\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416\\RuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {
